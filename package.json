@@ -26,5 +26,17 @@
     "@pmmmwh/react-refresh-webpack-plugin": "^0.5.13",
     "react-refresh": "^0.14.2"
   },
-  "private": true
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EversonBacelli/pam1_react_native.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EversonBacelli/pam1_react_native/issues"
+  },
+  "homepage": "https://github.com/EversonBacelli/pam1_react_native#readme",
+  "description": ""
 }
